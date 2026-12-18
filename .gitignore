@@ -1,0 +1,30 @@
+# Generated build artifacts
+build/
+*.o
+*.elf
+*.bin
+*.img
+*.iso
+
+# Debugging and logs
+*.log
+*.core
+core
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
